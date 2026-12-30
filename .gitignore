@@ -22,3 +22,4 @@ __pycache__/
 *.egg-info
 *.pyproj
 *.sln
+/src/generated/prisma
