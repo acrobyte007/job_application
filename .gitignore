@@ -6,3 +6,4 @@ coverage/
 .vscode/
 .idea/
 /src/generated/prisma
+*.tsbuildinfo
